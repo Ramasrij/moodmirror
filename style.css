@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.5s;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+
+.container {
+  text-align: center;
+  color: white;
+}
+
+textarea {
+  width: 80%;
+  height: 100px;
+  margin-top: 20px;
+  padding: 10px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+#mood-display {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
